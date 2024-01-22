@@ -53,7 +53,12 @@ Nazrin, a biology student needs a way to explore and study a variety of plants s
 2. Footer
 * About Us
 * Contact Information
+  - Phone
+  - Email
+  - Address
 * Social Media Links
+   - Facebook
+   - Instgram
 * Subscribe to Newsletter
 * Copyright
 
