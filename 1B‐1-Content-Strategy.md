@@ -44,11 +44,10 @@ Nazrin, a biology student needs a way to explore and study a variety of plants s
 * Home
 * Products
 * About Us
-* Contact
-* Photo Gallery
 * Blogs
+* Photo Gallery
 * Gift Certificates
-* Search Bar
+* Contact
 
 2. Footer
 * About Us
@@ -59,39 +58,77 @@ Nazrin, a biology student needs a way to explore and study a variety of plants s
 * Social Media Links
    - Facebook
    - Instgram
-* Subscribe to Newsletter
+* Subscribe to our Newsletter
 * Copyright
 
 
 ### Home Page
 1. Header
-2. Hero
-3. Featured Products
-4. Gardening Tips and Recommendations
-6. Testimonials
-7. Call-To-Action: Plan Your Visit Now
+2. Hero (CTA: Go Green! Shop Now)
+3. Welcome to Outback Nursery
+4. Discover Our Garden  Delights
+6. Garden Tips & Picks
+7. Customer Stories
+7. CTA: Plan Your Visit Now
 8. Footer
 
 
 ### Products
 1. Header
 2. Hero
-3. Product Categories
-* Trees (subcategory page)
-* Shrubs (subcategory page)
-* Additional Categories(subcategory page)
-4. Special Offers and Bundles
+3. Shop By Category
+* Conifers
+* Deciduous
+* Evergreen
+* Grasses and Bamboo
+* Vines
+* Edibles - Fruit, Nuts,  Berries
+* Japanese Maples
+* Trees
+* Shrubs
+* Vines
+* Edibles - Fruit, Nuts,  Berries 
+4. Seasonal Highlights
 5. Call to Action: Unlock Gardening Tips and Tricks
 6. Footer
 
 ### About Us
 1. Header
-2. Our Story
-3. Our Commitment
-4. Meet the Team
-5. Connect with Us (Social Media Links)
+2. Hero
+2. About Outdoor Nursery
+3. Meet the Team
+5. CTA: Step into Nature: Visit  Us Today!.
 6. Footer
 
+### Blogs
+
+1. Header
+2. Explore Categories 
+*  Gardening Tips
+*  Plant Care
+*  Garden Stories
+4. Featured Posts 
+5. Spread the Word on Social Platforms (Links to Social Media Sharing)
+6. CTA: Subscribe for Fresh Green Insights
+7. Footer
+
+### Photo Gallery
+1. Header
+2. Categories and Themes
+* Blossoming Gardens
+* Nursery Showcases
+* Customer Gardens
+3. Interactive Slideshow
+4. Call to Action: Share Your Green Haven
+5. Footer
+
+### Gift Certificates
+
+1. Header
+2. Steps to Order a Gift Certificate
+3. Personalization Preferences
+4. CTA: Need Help with Gift Certificates? Reach Out to Us
+5. Footer
 
 ### Contact Us
 
@@ -109,34 +146,7 @@ Nazrin, a biology student needs a way to explore and study a variety of plants s
 7. Footer
 
 
-### Photo Gallery
-1. Header
-2. Categories and Themes
-* Blossoming Gardens
-* Nursery Showcases
-* Customer Gardens
-3. Interactive Slideshow
-4. Call to Action: Share Your Green Haven
-5. Footer
 
 
-### Blogs
-
-1. Header
-2. Featured Posts (Highlighting Selected Articles)
-3. Explore Categories (Quick Access to Different Blog Topics)
-4. Recent Blog Entries (Latest Posts for Fresh Content)
-5. Call To Action - Stay Informed About New Blog Posts
-6. Spread the Word on Social Platforms (Links to Social Media Sharing)
-7. Footer
 
 
-### Gift Certificates
-
-1. Header
-2. Featured Certificates (Showcase Popular or Special Gift Certificates)
-3. Explore Gift Categories (Quick Access to Different Gift Options)
-4. Special Offers (Highlight Any Discounts or Bundled Gift Packages)
-5. Purchase Information (Steps to Order a Gift Certificate)
-6. Call To Action - Shop Your Favorites
-7. Footer
