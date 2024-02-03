@@ -2,22 +2,19 @@
 
 ## Business goals
 
-* Increase sales of nursery products, encompassing trees, shrubs, hedging, and various gardening items, with the aim of generating higher revenue and ensuring sustained business growth.
+* To provide information about available plants at Outback Nursery for an informed customer experience.
 * Establish the garden center as the preferred destination by emphasizing prompt service and offering the best selection of gardening products during the gardening season, creating a reputation for excellence in customer service and product variety.
 * Encourage the purchase of Gift Certificates, even in the off-season, to not only boost immediate sales but also maintain ongoing customer engagement throughout the year, thereby fostering loyalty and sustaining business relationships.
 
 ## User personas
 
 ## Likaya Rafeek
-
 Likaya Rafeek, a 55-year-old retired florist from Courtenay, BC, is a seasoned gardener who frequents Outback Nursery for her personal gardening projects. Likaya seeks unique and exotic plants to add a touch of creativity to her garden. She appreciates the quality and variety of plants offered by the nursery. Likaya's goal is to create a garden that reflects her years of experience in floral design, using Outback Nursery as her source for distinctive plants.
 
 ## Mohamed Rinaz
-
 Mohamed Rinaz, a 27-year-old chef residing in Comox, BC, relies on Outback Nursery to cultivate a flourishing culinary herb garden for his restaurant. With a keen interest in growing fresh herbs, Rinaz values the nursery's extensive selection and actively seeks expert advice on their cultivation. His primary goal is to maintain a sustainable herb garden that not only elevates the flavors of his culinary creations but also aligns with his commitment to using locally sourced, high-quality ingredients in his restaurant dishes.
 
 ## Nazrin Zuwair
-
 Nazrin Zuwair, a 25-year-old biology student from Cumberland, BC, is passionate about studying plant biology. Nazrin explores Outback Nursery for her academic interest, seeking a variety of plants to study their characteristics. She appreciates the nursery's role in supporting her academic pursuits, and her goal is to deepen her understanding of plant biology through hands-on experience with different plant species.
 
 ## Need statements
