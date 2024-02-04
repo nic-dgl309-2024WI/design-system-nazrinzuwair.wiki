@@ -62,22 +62,19 @@ Nazrin, a biology student, needs a way to explore and study a variety of plants 
 
 
 ### Home Page
-1. Header
-2. Hero (CTA: Explore Our Plant Collection Now!)
-3. Winter Break Update (CTA: Gift the Greenery with Our Exclusive Certificates!)
-4. A Glimpse into Our Green World
-5. Our Green Garden Gallery
+1. Hero (CTA: Explore Our Plant Collection Now!)
+2. Winter Break Update (CTA: Gift the Greenery with Our Exclusive Certificates!)
+3. A Glimpse into Our Green World
+4. Our Green Garden Gallery
 * Site 
 * Rocks 
 * Our plants
-6. Steps to Order a Gift Certificate (CTA: Need Help with Gift Certificates?)
-7. CTA: Plan Your Visit Now
-8. Footer
+5. Steps to Order a Gift Certificate (CTA: Need Help with Gift Certificates?)
+6. CTA: Plan Your Visit Now
 
 ### Products
-1. Header
-2. Hero
-3. Our  Exclusive Plant Collections
+1. Hero
+2. Our  Exclusive Plant Collections
 * Conifers
 * Deciduous
 * Evergreen
@@ -89,40 +86,32 @@ Nazrin, a biology student, needs a way to explore and study a variety of plants 
 * Shrubs
 * Vines
 * Edibles - Fruit, Nuts,  Berries 
-4. Seasonal Highlights
-5. Call to Action: Unlock Gardening Tips and Tricks
-6. Footer
+3. Seasonal Highlights
+4. Call to Action: Unlock Gardening Tips and Tricks
 
 ### About Us
-1. Header
-2. Hero
-3. About Outdoor Nursery
-4. Customer Stories
-5. CTA: Step into Nature: Visit  Us Today!.
-6. Footer
+1. Hero
+2. About Outdoor Nursery
+3. Customer Stories
+4. CTA: Step into Nature: Visit  Us Today!.
 
 ### Blogs
 
-1. Header
-2. Floral Wisdom by Annette
-3. Spread the Word on Social Platforms (Links to Social Media Sharing)
-4. CTA: Subscribe for Fresh Green Insights
-5. Footer
-
+1. Floral Wisdom by Annette
+2. Spread the Word on Social Platforms (Links to Social Media Sharing)
+3. CTA: Subscribe for Fresh Green Insights
 
 ### Contact Us
 
-1. Header
-2. Connect with Us 
+1. Connect with Us 
 * Phone number
 * Email
-3. Let's Talk!
+2. Let's Talk!
 * Contact Form
-4. Find Us on the Map 
+3. Find Us on the Map 
 * Google Map
-5. Stay Connected
+4. Stay Connected
 * Social Media Links
-6. Footer
 
 
 
