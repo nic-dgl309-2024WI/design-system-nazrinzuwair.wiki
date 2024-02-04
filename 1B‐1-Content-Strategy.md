@@ -44,8 +44,6 @@ Nazrin, a biology student, needs a way to explore and study a variety of plants 
 * Products
 * About Us
 * Blogs
-* Photo Gallery
-* Gift Certificates
 * Contact
 
 2. Footer
