@@ -137,10 +137,9 @@ Nazrin, a biology student, needs a way to explore and study a variety of plants 
 * Contact Form
 4. Find Us on the Map 
 * Google Map
-5. Business Hours
-6. Stay Connected
+5. Stay Connected
 * Social Media Links
-7. Footer
+6. Footer
 
 
 
