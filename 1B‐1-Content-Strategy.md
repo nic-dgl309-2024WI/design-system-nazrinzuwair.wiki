@@ -63,14 +63,16 @@ Nazrin, a biology student, needs a way to explore and study a variety of plants 
 
 ### Home Page
 1. Header
-2. Hero (CTA: Go Green! Shop Now)
-3. Welcome to Outback Nursery
-4. Discover Our Garden  Delights
-6. Garden Tips & Picks
-7. Customer Stories
+2. Hero (CTA: Explore Our Plant Collection Now!)
+3. Winter Break Update (CTA: Gift the Greenery with Our Exclusive Certificates!)
+4. A Glimpse into Our Green World
+5. Our Green Garden Gallery
+* Site 
+* Rocks 
+* Our plants
+6. Steps to Order a Gift Certificate (CTA: Need Help with Gift Certificates?)
 7. CTA: Plan Your Visit Now
 8. Footer
-
 
 ### Products
 1. Header
