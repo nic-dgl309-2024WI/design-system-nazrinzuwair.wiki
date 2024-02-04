@@ -22,11 +22,11 @@ Nazrin Zuwair, a biology student, is looking for a way to explore and study a di
 
 ## Need statements
 
-Likaya, a seasoned gardener needs a way to access unique and exotic plants so that she can infuse her garden with creative flair, aiming to achieve a distinctive and aesthetically pleasing garden.
+Likaya, a seasoned gardener needs a way to access unique and exotic plants so that she can infuse her garden with creative flair.
 
 Rinaz, a chef, needs a way to reliably source fresh herbs so that he can enhance the flavors of his culinary creations.
 
-Nazrin, a biology student needs a way to explore and study a variety of plants so that she can foster hands-on experience with different plant species, supporting her academic pursuits in the field.
+Nazrin, a biology student, needs a way to explore and study a variety of plants so that she can foster hands-on experience with different plant species.
 
 ## Call to actions 
 
