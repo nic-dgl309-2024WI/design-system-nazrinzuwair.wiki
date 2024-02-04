@@ -104,14 +104,10 @@ Nazrin, a biology student, needs a way to explore and study a variety of plants 
 ### Blogs
 
 1. Header
-2. Explore Categories 
-*  Gardening Tips
-*  Plant Care
-*  Garden Stories
-4. Featured Posts 
-5. Spread the Word on Social Platforms (Links to Social Media Sharing)
-6. CTA: Subscribe for Fresh Green Insights
-7. Footer
+2. Floral Wisdom by Annette
+3. Spread the Word on Social Platforms (Links to Social Media Sharing)
+4. CTA: Subscribe for Fresh Green Insights
+5. Footer
 
 ### Photo Gallery
 1. Header
