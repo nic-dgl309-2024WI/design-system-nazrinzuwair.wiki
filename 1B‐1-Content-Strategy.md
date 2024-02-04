@@ -96,8 +96,8 @@ Nazrin, a biology student, needs a way to explore and study a variety of plants 
 ### About Us
 1. Header
 2. Hero
-2. About Outdoor Nursery
-3. Meet the Team
+3. About Outdoor Nursery
+4. Customer Stories
 5. CTA: Step into Nature: Visit  Us Today!.
 6. Footer
 
