@@ -18,5 +18,48 @@
 1. Change the "Shop By" heading on the Products page as it's not an ecommerce site.
 
 
+## Revisions
+
+1. Refined the first business goal tailored to Outback Nursery's objectives as follows:
+    * To provide information about available plants at Outback Nursery for an informed customer experience.
+
+2. Updated the user persona by eliminating unnecessary details for better clarity and relevance
+
+    * Likaya Rafeek, an experienced gardener, seeks a reliable means to access unique and exotic plants. Her aim is to infuse her garden with a creative touch, aspiring to create a distinctive and aesthetically pleasing outdoor space that reflects her extensive experience in floral design.
+    * Mohamed Rinaz, a dedicated chef, is actively searching for a dependable source of fresh herbs. His primary objective is to elevate the flavors of his culinary creations, aiming to deliver exceptional dining experiences to his customers.
+    * Nazrin Zuwair, a biology student, is looking for a way to explore and study a diverse range of plants. Her objective is to gain hands-on experience with different plant species, supporting her academic pursuits in the field of plant biology.
+
+3. Corrected the format of the need statements
+
+    * Likaya, a seasoned gardener needs a way to access unique and exotic plants so that she can infuse her garden with creative flair.
+
+    * Rinaz, a chef, needs a way to reliably source fresh herbs so that he can enhance the flavors of his culinary creations.
+
+    * Nazrin, a biology student, needs a way to explore and study a variety of plants so that she can foster hands-on experience with different plant species.
 
 
+4. Updated the CTAs by removing generic and unrelated ones, focusing on short, creative, and client-specific calls to action
+
+* Increase Social Media Engagement: Follow Our Social Channels, Connect with Us Today, Follow Us for Green Updates, Subscribe for Fresh Green Insights, Subscribe to our Newsletter
+
+* Enhance Customer Engagement and Boost Nursery Visits: Plan Your Visit Now, Step into Nature: Visit  Us Today!, Explore Our Nursery Today!", Elevate Your Day with a Delightful Nursery Visit!
+
+* Enrich Experiences with Our personalized gift Certificates: Need Help with Gift Certificates?,  Unlock the Magic of Our Gift Certificates, Get Your Personalized Gift Certificates 
+
+5. Updated the Home Page
+* Modifyied the Hero section CTA to “Explore Our Plant Collection Now!” 
+* Added a winter break update section with a corresponding CTA for gift certificates (CTA: Gift the Greenery with Our Exclusive Certificates!) 
+* Included the Our Green Garden Gallery section on the home page. 
+* Introduced a new section about gift certificates with a CTA: Need Help with Gift Certificates? Reach Out to Us, linking to the contact us page. 
+* Renamed the heading from "Welcome to Outback Nursery" to "A Glimpse into Our Green World". 
+* Removed the sections "Discover Our Garden  Delights," "Garden Tips & Picks," and "Customer Stories."
+
+6. Renamed the “Shop By Category” heading to “Explore Our Exclusive Plant Collections” to avoid conveying an ecommerce feel.
+
+7. Updated the About Us page by removing the “Meet the Team” section and adding a section for “Customer Stories
+
+8. Updated the Blogs page by removing the sections of Explore Categories and Featured Posts and added a new section for “Floral Wisdom by Annette.”
+
+9. Updated the Contact Us page by removing the “ Business Hours” section
+
+10. Removed the universal content listed on individual pages
