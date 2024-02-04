@@ -7,15 +7,15 @@
 
 ## Feedback
 1. Ensure the writing sound like a human wrote it and is tailored specifically to Outback Nursery.
-1. Properly format the Wiki using h1, h2, h3, and lists as specified.
-1. All references to products and services must be specific to Outback Nursery.
-1. Refine business goals to align closely with Outback Nursery's objectives.
-1. Eliminate unimportant information from the user persona.
-1. Correctly format the need statement.
-1. Trim and refine the Calls-to-Action (CTAs) to be short, creative, and specific.
-1. Integrate gallery and gift certificate sections into the homepage, removing individual pages for them.
-1. Add a customer stories section to the About Us page.
-1. Change the "Shop By" heading on the Products page as it's not an ecommerce site.
+2. Properly format the Wiki using h1, h2, h3, and lists as specified.
+3. All references to products and services must be specific to Outback Nursery.
+4. Refine business goals to align closely with Outback Nursery's objectives.
+5. Eliminate unimportant information from the user persona.
+6. Correctly format the need statement.
+7. Trim and refine the Calls-to-Action (CTAs) to be short, creative, and specific.
+8. Integrate gallery and gift certificate sections into the homepage, removing individual pages for them.
+9. Add a customer stories section to the About Us page.
+10. Change the "Shop By" heading on the Products page as it's not an ecommerce site.
 
 
 ## Revisions
@@ -65,3 +65,15 @@
 10. Removed the universal content listed on individual pages
 
 11. Update the header of the universal content by removing the Blogs and Gift Certificate pages
+
+12. Updated the site map to match the outline
+
+13. Updated the CTAs to show how a user would move through the site as follows
+* CTA: Explore Our Plant Collection Now! (Links to Product Us Page > Our Exclusive Plant Collections section)
+* CTA: Gift the Greenery with Our Exclusive Certificates! (Links to Home Page > Steps to Order a Gift Certificate Collections section)
+* CTA: Need Help with Gift * Certificates? (Links to Contact Us Page > Let’s Talk section)
+* CTA: Plan Your Visit Now (Links to Contact Us Page > Let’s Talk section)
+* Call to Action: Unlock Gardening Tips and Tricks (Links to Blogs Page > Floral Wisdom by Annette section)
+* CTA: * Step into Nature: Visit  * Us Today!. (Links to Contact Us Page > Find Us on the Map section)
+
+
