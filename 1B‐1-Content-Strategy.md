@@ -77,7 +77,7 @@ Nazrin, a biology student, needs a way to explore and study a variety of plants 
 ### Products
 1. Header
 2. Hero
-3. Shop By Category
+3. Our  Exclusive Plant Collections
 * Conifers
 * Deciduous
 * Evergreen
