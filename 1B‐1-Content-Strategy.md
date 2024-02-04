@@ -9,13 +9,16 @@
 ## User personas
 
 ## Likaya Rafeek
-Likaya Rafeek, a 55-year-old retired florist from Courtenay, BC, is a seasoned gardener who frequents Outback Nursery for her personal gardening projects. Likaya seeks unique and exotic plants to add a touch of creativity to her garden. She appreciates the quality and variety of plants offered by the nursery. Likaya's goal is to create a garden that reflects her years of experience in floral design, using Outback Nursery as her source for distinctive plants.
+
+Likaya Rafeek, an experienced gardener, seeks a reliable means to access unique and exotic plants. Her aim is to infuse her garden with a creative touch, aspiring to create a distinctive and aesthetically pleasing outdoor space that reflects her extensive experience in floral design.
 
 ## Mohamed Rinaz
-Mohamed Rinaz, a 27-year-old chef residing in Comox, BC, relies on Outback Nursery to cultivate a flourishing culinary herb garden for his restaurant. With a keen interest in growing fresh herbs, Rinaz values the nursery's extensive selection and actively seeks expert advice on their cultivation. His primary goal is to maintain a sustainable herb garden that not only elevates the flavors of his culinary creations but also aligns with his commitment to using locally sourced, high-quality ingredients in his restaurant dishes.
+
+Mohamed Rinaz, a dedicated chef, is actively searching for a dependable source of fresh herbs. His primary objective is to elevate the flavors of his culinary creations, aiming to deliver exceptional dining experiences to his customers.
 
 ## Nazrin Zuwair
-Nazrin Zuwair, a 25-year-old biology student from Cumberland, BC, is passionate about studying plant biology. Nazrin explores Outback Nursery for her academic interest, seeking a variety of plants to study their characteristics. She appreciates the nursery's role in supporting her academic pursuits, and her goal is to deepen her understanding of plant biology through hands-on experience with different plant species.
+
+Nazrin Zuwair, a biology student, is looking for a way to explore and study a diverse range of plants. Her objective is to gain hands-on experience with different plant species, supporting her academic pursuits in the field of plant biology.
 
 ## Need statements
 
