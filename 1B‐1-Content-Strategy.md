@@ -109,23 +109,6 @@ Nazrin, a biology student, needs a way to explore and study a variety of plants 
 4. CTA: Subscribe for Fresh Green Insights
 5. Footer
 
-### Photo Gallery
-1. Header
-2. Categories and Themes
-* Blossoming Gardens
-* Nursery Showcases
-* Customer Gardens
-3. Interactive Slideshow
-4. Call to Action: Share Your Green Haven
-5. Footer
-
-### Gift Certificates
-
-1. Header
-2. Steps to Order a Gift Certificate
-3. Personalization Preferences
-4. CTA: Need Help with Gift Certificates? Reach Out to Us
-5. Footer
 
 ### Contact Us
 
