@@ -63,3 +63,5 @@
 9. Updated the Contact Us page by removing the “ Business Hours” section
 
 10. Removed the universal content listed on individual pages
+
+11. Update the header of the universal content by removing the Blogs and Gift Certificate pages
