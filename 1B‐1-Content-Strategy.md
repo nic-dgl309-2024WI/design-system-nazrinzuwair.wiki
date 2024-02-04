@@ -30,10 +30,9 @@ Nazrin, a biology student, needs a way to explore and study a variety of plants 
 
 ## Call to actions 
 
-* Increase Sales of Nursery Products: Shop Our Products, Start Shopping Today, Shop Your Favorites
-* Promote Garden Center as the Go-to Destination: Visit Us Today, Explore Our Garden Center, Plan Your Visit Now
-* Establish Outback Nursery as a Knowledge Hub: Read More, Grow More, Unlock Gardening Tips and Tricks, Explore Our Resources
-* Increase Social Media Engagement and Community Building: Follow Our Social Channels, Connect with Us Today, Follow Us for Green Updates, Follow for Exclusive Garden Insights
+* Increase Social Media Engagement: Follow Our Social Channels, Connect with Us Today, Follow Us for Green Updates, Subscribe for Fresh Green Insights, Subscribe to our Newsletter
+* Enhance Customer Engagement and Boost Nursery Visits: Plan Your Visit Now, Step into Nature: Visit  Us Today!, Explore Our Nursery Today!", Elevate Your Day with a Delightful Nursery Visit!
+* Enrich Experiences with Our personalized gift Certificates: Need Help with Gift Certificates?,  Unlock the Magic of Our Gift Certificates, Get Your Personalized Gift Certificates 
 
 ## Content outline 
 
