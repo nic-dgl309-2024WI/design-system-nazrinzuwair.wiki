@@ -80,25 +80,25 @@
 
 ### What did you learn?
 
-    * In this project, I've learned the importance of Wiki formatting, utilizing H1, H2, and lists to establish a clear and organized structure. I also grasped the significance of precisely wording CTAs to align with the business goals. Moreover, I've gained insights into placing sections strategically, like testimonials within the home or about us page, without creating individual pages for each.
+In this project, I've learned the importance of Wiki formatting, utilizing H1, H2, and lists to establish a clear and organized structure. I also grasped the significance of precisely wording CTAs to align with the business goals. Moreover, I've gained insights into placing sections strategically, like testimonials within the home or about us page, without creating individual pages for each.
 
 ### What would you do differently?
 
-    * I believe it would be beneficial to conduct a more thorough assessment of the business nature and goals before diving into site map creation and content strategy. This way, I can ensure a more accurate initial approach, potentially saving time on extensive revisions.
+I believe it would be beneficial to conduct a more thorough assessment of the business nature and goals before diving into site map creation and content strategy. This way, I can ensure a more accurate initial approach, potentially saving time on extensive revisions.
 
 ### Was anything unclear in the instructions?
 
-    * I feel that including examples upfront, such as adding a CTA like 'Talk to an expert (links to About Us page > Teams section)' in the sitemap, could have been beneficial. This would provide clearer guidance in creating the sitemap and content strategy, especially in more confusing areas
+I feel that including examples upfront, such as adding a CTA like 'Talk to an expert (links to About Us page > Teams section)' in the sitemap, could have been beneficial. This would provide clearer guidance in creating the sitemap and content strategy, especially in more confusing areas
 
 ### Did anything really ‘click’ for you in this part of your project?
 
-    * Yes, working on the Module 1 report felt like a reflection for me. I utilized the Module 1 feedback provided to create a self-reflection, which proved valuable in identifying and correcting my mistakes.
+Yes, working on the Module 1 report felt like a reflection for me. I utilized the Module 1 feedback provided to create a self-reflection, which proved valuable in identifying and correcting my mistakes.
 
 
 ###  How are you feeling about your project overall?
 
-    * I feel like I'm on the right track, and I'm happy because I've learned how a real web development company operates, especially with content analysis and site mapping.
+I feel like I'm on the right track, and I'm happy because I've learned how a real web development company operates, especially with content analysis and site mapping.
 
 ### Any concerns?
 
-    * Everything is good for now
+Everything is good for now
