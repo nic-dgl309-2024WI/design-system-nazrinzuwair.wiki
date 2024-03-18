@@ -40,4 +40,38 @@
    -  Convert the gift certificate section into a accordion format for mobile view.
    -  Transfer the FAQ section to the blog page and remove it from the wireframe.
 
+## Revisions
+
+1. About Me Page:
+
+   -  Removed the side navigation from the About Me page.
+   -  Implemented a width container for the entire content of the About Me page.
+   -  Organized the "My Favorite Tools are" and "My skills include" sections into two columns across the width for desktop view and vertically for mobile view.
+
+2. Colors Page:
+   -  Adjusted the width of the content on the Colors page to ensure visibility without any cutoff on any screen sizes.
+
+3. Typography Page:
+   -  Added margin around headings to create more space on the Typography page.
+   -  Updated the "Font Uses" table with class names for each Heading1, Heading2, Heading3, Paragraph, List Items, Forms and Buttons.
+
+4. Spacing:
+   -  Categorized padding and margin values into separate tables based on their measurements (e.g., 1rem, 1.25 rem, 1.5 rem, 2 rem) for clarity.
+
+5. Containers Page:
+   -  Updated the colors of the visual representations for width on the Containers page to match those specified in the style.css.
+   -  Converted tables within the Containers page into flex grids to display both max-width and full-width options.
+
+6. BEM Naming Convention:
+   -  Updated the names assigned for classes and utilities and elements by following BEM naming convention and added the missing namespaces.
+
+7. Wireframes:
+   -  Redesigned the wireframe navigation bars for both mobile and desktop views by removing "Home" and adding "Products, Services, Resources, About Us, and Contact."
+   -  Added appropriate sections with suitable components (e.g., accordions, carousels, cards) tailored to the content they will contain.
+   -  Added a simple announcement section below Hero section to display information about winter, summer, etc. updates.
+   -  Updated the product section title with "Our Offerings" and changed the layout to display all the product major headings in the form of cards.
+   -  Redrew the wireframes entirely by changing the order to show an easy and clear hierarchy of information flow.
+   -  Added the FAQ into the Resources page.
+   -  Revised the call-to-action (CTA) in the hero section to "Select your favorite plant now."
+
 
