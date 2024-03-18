@@ -74,4 +74,24 @@
    -  Added the FAQ into the Resources page.
    -  Revised the call-to-action (CTA) in the hero section to "Select your favorite plant now."
 
+## Reflection
+
+### What did you learn?
+I learned about the importance of placing appropriate spacing to improve readability and the clear flow of information, along with its connection to accessibility enhancement. Additionally, I gained insights into making a side navbar stick to the page and fixing content within appropriate widths using properties like max-width. Moreover, I learned about the significance of drawing wireframes accurately and how it facilitates the website-building process.
+
+### What would you do differently?
+I initially mishandled BEM naming conventions, leading to time wasted in redoing them. Next time, I'll prioritize correctly implementing BEM naming conventions from the start, despite the additional time it may take. Additionally, I'll conduct thorough research to better understand user perspectives before creating wireframes, ensuring clarity and avoiding confusion in component design.
+
+### Was anything unclear in the instructions?
+Yes, I found several questions to be quite confusing initially, requiring significant time to grasp their requirements fully.
+
+### Did anything really ‘click’ for you in this part of your project?
+This part of the project provided valuable insights into how real web development companies operate and the critical role that small factors like spacing, containers, and colors play in enhancing the overall user experience.
+
+### How are you feeling about your project overall?
+Overall, I'm feeling good about my performance. However, given more time and fewer assignment pressures, I believe I could further self-study and enhance my skills.
+
+### Any concerns?
+I feel that with more allocated time for tasks, I could demonstrate outstanding performance. However, given the current time constraints and the weight of other assignments, I find myself lacking sufficient time to fully showcase my abilities.
+
 
