@@ -2,7 +2,7 @@
 
 ## Quality Assurance Testing
 
-* Navigation
+* ### Navigation
 
    **Issue:** Logo Link Redirects and Missing Active States
 
@@ -11,3 +11,27 @@
 
   **Solution:**
   To rectify the logo redirect issue, the logo image was wrapped within an anchor `<a>` tag with the appropriate home page URL. Furthermore, active states were implemented for all relevant links, ensuring a seamless user experience.
+
+   **Results from W3C Link Checker**
+
+* ### Functionality
+
+ 1. Form Submission and Validation:
+The form submission works perfectly, as it does not allow the user to submit the form without entering the details in the appropriate format. Additionally, it displays a success alert message upon successful submission.
+
+2. Button:
+All the buttons work perfectly and redirect to the coming-soon page.
+
+3. Image Loading:
+No delays or issues with image loading were observed.
+
+4. Hover State:
+Issue: The hover state was not implemented into the navigation bar of the Outback Nursery homepage.
+Fixed: Hover effects were added, including a change in font color and cursor, to enhance user interaction.
+
+5. Slider Functioning:
+Issue: The slider was not functioning correctly, with only the first slide remaining static while the rest moved upon clicking the < >.
+Fixed: The issue was resolved by correcting the JavaScript, ensuring smooth movement of all slides.
+
+6. Pagination Functioning:
+Pagination worked fine without any issues.
