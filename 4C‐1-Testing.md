@@ -65,3 +65,17 @@ Based on the HTML validation result, it was found that the section of announceme
   
   ![image](https://github.com/nic-dgl309-2024WI/design-system-nazrinzuwair/assets/144160072/05b1217b-62e8-48ee-bb5f-d3892f5820e0)
 
+## Performance testing 
+
+* Pingdom Website Speed Test [Before]
+
+  ![image](https://github.com/nic-dgl309-2024WI/design-system-nazrinzuwair/assets/144160072/e18e2feb-a0da-430b-ad98-18150ddd443e)
+
+* Pagespeed Insights - Mobile [Before]
+
+  ![image](https://github.com/nic-dgl309-2024WI/design-system-nazrinzuwair/assets/144160072/7d81e7dd-b5eb-4d06-b4d9-df70a97117f0)
+
+* Pagespeed Insights - Desktop [Before]
+
+  ![image](https://github.com/nic-dgl309-2024WI/design-system-nazrinzuwair/assets/144160072/e937de24-d7f6-473f-9604-e05c964d6553)
+
