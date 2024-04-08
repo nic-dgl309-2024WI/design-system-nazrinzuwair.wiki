@@ -41,4 +41,11 @@ Pagination worked fine without any issues.
 
 * ### Content
 
+1. Typos 
 
+2. Images 
+All the images are accurately placed in relation to the page content.
+
+* ### Brand consistency
+
+  Yes, the brand consistency is maintained throughout the product. I ensure that the same style is applied consistently to buttons, sections with similar flows, and other elements such as links and cards. Additionally, there is uniformity in how buttons, links, and cards function and appear, including the hover effects.
