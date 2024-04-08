@@ -41,12 +41,24 @@ Pagination worked fine without any issues.
 
 * ### Content
 
-1. Typos 
-I noticed a small mistake in the class name 'heade__c-navbar-top' in the header section, which was then corrected to 'header__c-navbar-top'. Other than that, no typos were found
+1. Typos: I noticed a small mistake in the class name 'heade__c-navbar-top' in the header section, which was then corrected to 'header__c-navbar-top'. Other than that, no typos were found
 
-2. Images 
-All the images are accurately placed in relation to the page content.
+2. Images: All the images are accurately placed in relation to the page content.
 
 * ### Brand consistency
 
   Yes, the brand consistency is maintained throughout the product. I ensure that the same style is applied consistently to buttons, sections with similar flows, and other elements such as links and cards. Additionally, there is uniformity in how buttons, links, and cards function and appear, including the hover effects.
+
+## HTML and CSS code validation
+
+* HTML Validation result of Outback Nursery Home Page [Before]
+
+  ![image](https://github.com/nic-dgl309-2024WI/design-system-nazrinzuwair/assets/144160072/d2ac2564-61a2-4a43-833c-075b294c65a3)
+
+Based on the HTML validation result, it was found that the section of announcement lacks a heading. To address this, I changed the section element to a div element, as recommended.
+
+* HTML Validation result of Outback Nursery Home Page [After]
+  
+ ![image](https://github.com/nic-dgl309-2024WI/design-system-nazrinzuwair/assets/144160072/b8039c19-8054-461c-8afe-c135b7c7d4f2)
+
+
