@@ -42,6 +42,7 @@ Pagination worked fine without any issues.
 * ### Content
 
 1. Typos 
+I noticed a small mistake in the class name 'heade__c-navbar-top' in the header section, which was then corrected to 'header__c-navbar-top'. Other than that, no typos were found
 
 2. Images 
 All the images are accurately placed in relation to the page content.
