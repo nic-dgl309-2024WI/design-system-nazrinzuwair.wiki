@@ -59,6 +59,9 @@ Based on the HTML validation result, it was found that the section of announceme
 
 * HTML Validation result of Outback Nursery Home Page [After]
   
- ![image](https://github.com/nic-dgl309-2024WI/design-system-nazrinzuwair/assets/144160072/b8039c19-8054-461c-8afe-c135b7c7d4f2)
+  ![image](https://github.com/nic-dgl309-2024WI/design-system-nazrinzuwair/assets/144160072/b8039c19-8054-461c-8afe-c135b7c7d4f2)
 
+* CSS Validation result of Outback Nursery Home Page [Before]
+  
+  ![image](https://github.com/nic-dgl309-2024WI/design-system-nazrinzuwair/assets/144160072/05b1217b-62e8-48ee-bb5f-d3892f5820e0)
 
