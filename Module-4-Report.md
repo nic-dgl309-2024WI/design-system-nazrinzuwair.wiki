@@ -60,3 +60,29 @@
 8. Reduce column widths for text on design system
 
    - I've optimized the layout of the typography page by reducing the width of the column displaying text content.
+
+## Reflection
+
+  - **What did you learn?**
+
+     I learned about the importance of following BEM and namespacing, and how doing so correctly improves code readability. Additionally, I learned how to use utility classes to minimize repetitive coding. Sketching wireframes as a guide in website development helped streamline my coding process. Moreover, I understood how using Chrome Developer Tools aids in troubleshooting issues, making coding more efficient.
+
+  - **What would you do differently?**
+
+     Next time, as my first step in coding, I will put effort into typing class names accurately by following BEM and namespacing, as this was the main struggle I faced.
+
+  - **Was anything unclear in the instructions?**
+
+     Certain instructions were unclear to me personally, requiring significant time to understand the actual requirements. Additionally, they were not always direct.
+
+  - **Did anything really ‘click’ for you in this part of your project?**
+
+     Yes, I understood how actual companies and teams work on a project through team discussions. I realized the importance of other developers' ideas in developing an outstanding project. Also, developing the project step by step, starting with wireframes, helped me understand the flow of web development.
+
+  - **How are you feeling about your project overall?**
+
+     I am feeling very happy and confident about my development skills. Additionally, I identified areas for improvement through this project to enhance my career prospects.
+
+  - **Any concerns?**
+
+     I hope that if we had more time for coding instead of discussions, we could have developed more skills and learned more from the lecturer.
