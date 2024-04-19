@@ -86,3 +86,21 @@
   - **Any concerns?**
 
      I hope that if we had more time for coding instead of discussions, we could have developed more skills and learned more from the lecturer.
+
+## Bonus Revisions
+
+1. FAQ Section
+
+   - I added a new FAQ section to the Outback Nursery Homepage, which was not originally included in the wireframe design. This addition enhances user experience by providing valuable information and addressing common queries.
+
+2. Updated Call-to-Action (CTA)
+
+   - I revamped the existing call-to-action (CTA) elements with more appropriate ones, ensuring they effectively prompt user engagement. 
+
+3. SEO Optimization
+
+   - I optimized the content included across the website for search engine optimization (SEO). This effort resulted in achieving an 80 score in Pagespeed Insight testing, improving website visibility and performance.
+
+4. Design System Alignment Updates
+
+   - I implemented proper alignment adjustments for both desktop and mobile views on the design system pages. These enhancements ensure a consistent and visually pleasing layout across different devices, enhancing user experience and usability.
