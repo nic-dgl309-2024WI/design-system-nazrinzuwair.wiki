@@ -20,3 +20,43 @@
    * Ensure labels are added to forms for better accessibility, aiding users who rely on screen readers.
    * Consider adjusting the top navigation for better center alignment and logo placement, enhancing visual balance.
    * Reduce column widths on the accordion and text sections of the design system for improved readability and aesthetics.
+
+## Revisions
+
+1. Some very large commits
+
+   - I refrained from making alterations to this section due to the complexity of amending previously committed git commits. However, I ensured that any new git commits made are succinct and straightforward for better comprehension.
+
+2. Missing some namespaces
+
+   - I rectified the namespace issue by ensuring that most of the classes follow a structured naming convention. Specifically, I focused on updating the classes related to the sidebar within the <aside> element, as well as addressing the container of the design system. This adherence to namespaces helps maintain consistency and organization within the codebase.
+
+3. BEM conventions in header section
+
+   - I corrected the BEM conventions in the header section of the Outback Nursery Homepage by updating the class names to adhere to the Block Element Modifier (BEM) methodology. Specifically, I assigned the class "c-header" to the <header> element, denoting it as the block. Nested elements within the header, such as the wrapper, navbar, and navbar items, were appropriately named using double underscores "__" to indicate elements of the block. For instance, the wrapper element was updated to 'c-header__wrapper-width', the navbar element to 'c-header__navbar', and each navbar item to 'c-header__navbar-item'. This adherence to BEM conventions enhances code organization and maintainability.
+
+4. Text Alignment Updates
+
+   - To comply with the guideline of avoiding justified text, I've adjusted the text alignment of main paragraphs across the pages. Each paragraph is now left-aligned for improved readability and consistency.
+     Here are the updates made:
+
+   - **Left-aligned paragraphs**: The CSS properties for text alignment have been set to "left" for elements such as `.c-journey__description`, `.c-faq__answer`, `.c-newsletter__description`, `.c-hero__content p`, `.c-services__text`, and `.c-giftcertificate__content`.
+
+   - **Mobile optimization**: Some paragraphs have been centered aligned for better readability on mobile devices, ensuring a seamless user experience across various screen sizes.
+
+5. Add labels to form for accessibility
+
+   - To enhance accessibility, I've added descriptive labels to the form fields. Additionally, I've updated the placeholders to provide clearer instructions for users, further improving the user experience.
+
+
+6. Adjust top nav center alignment and logo placement
+
+   - I've made enhancements to the top navigation bar to improve its visual appearance and alignment. In desktop view, I've adjusted the navigation bar to align center horizontally, providing a more balanced layout. Additionally, I've ensured that the navigation links are vertically centered within the navigation bar, enhancing the overall symmetry and aesthetics. 
+
+7. Reduce column widths on accordion
+
+   - In order to improve the layout and readability of the accordion component, I've reduced the width of each accordion item in desktop view. Additionally, I've repositioned the arrow icon to the right of the accordion heading text for a more intuitive and visually pleasing design.
+
+8. Reduce column widths for text on design system
+
+   - I've optimized the layout of the typography page by reducing the width of the column displaying text content.
